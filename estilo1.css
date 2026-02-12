@@ -1,0 +1,62 @@
+*{
+    background-color: white;
+}
+.encabezado{
+    background-color: black;
+    height: 150px;
+    margin:0.5%;
+}
+.izquierda{
+    background-color: black;
+    height: 550px;
+    width: 37%;
+    margin:0.5%;
+    float: left;
+}
+.recuadro{
+    background-color: black;
+    height: 300px;
+    width: 61%;
+    margin:0.5%;
+    float: right;
+}
+.abajo{
+    background-color: black;
+    height: 235px;
+    width: 31%;
+    margin:0.5%;
+    float: left;
+}
+.bajo{
+    background-color: black;
+    height: 235px;
+    width: 29%;
+    margin:0.5%;
+    float: right;
+}
+.arriba{
+    background-color: red;
+    height: 100px;
+    margin:1%;
+}
+.viz{
+    background-color: red;
+    height: 160px;
+    width: 31%;
+    margin:1%;
+    float: left;
+}
+.med{
+    background-color: red;
+    height: 160px;
+    width: 32%;
+    margin:1%;
+    float: left;
+}
+.der{
+    background-color: red;
+    height: 160px;
+    width: 31%;
+    margin:1%;
+    float: left;
+}
